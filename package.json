@@ -1,0 +1,9 @@
+{
+  "name": "vidspeed",
+  "version": "1.0.0",
+  "description": "chrome & firefox video playback speed extension",
+  "private": true,
+  "scripts": {
+    "pack": "python scripts/pack.py"
+  }
+}
