@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "vidspeed",
-  "version": "1.0.0",
-  "description": "adjust HTML5 video playback speed.",
+  "version": "1.0.1",
+  "description": "adjust html5 video playback speed.",
   "icons": {
     "128": "icons/icon.png"
   },

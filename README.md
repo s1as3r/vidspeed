@@ -1,6 +1,6 @@
 # vidspeed
 
-lightweight chrome & firefox web extension for adjusting HTML5 `<video>` `playbackRate`.
+lightweight chrome & firefox web extension for adjusting html5 `<video>` `playbackRate`.
 
 ## install & test locally
 

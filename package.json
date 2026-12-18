@@ -1,6 +1,6 @@
 {
   "name": "vidspeed",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "chrome & firefox video playback speed extension",
   "private": true,
   "scripts": {
